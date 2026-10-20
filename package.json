@@ -1,0 +1,30 @@
+{
+  "name": "jobportal",
+  "version": "1.0.0",
+  "description": "Full Stack Job Portal Application with MERN (MongoDB, Express, React, Node.js)",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm --prefix server start\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "node server/seed.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "keywords": [
+    "mern",
+    "jobportal",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "tailwindcss"
+  ],
+  "author": "jeevan0345",
+  "license": "MIT"
+}
